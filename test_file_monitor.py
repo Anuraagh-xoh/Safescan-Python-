@@ -10,7 +10,7 @@ class TestHeuristicScanner(unittest.TestCase):
         self.scanner = HeuristicScanner()
 
     def test_check_entropy_empty(self):
-        self.assertEqual(self.scanner.check_entropy(""), 0)
+        self.assertEqual(self.scanner.check_entropy(b""), 0)
 
     def test_check_entropy_non_empty(self):
         entropy = self.scanner.check_entropy("aaaabbbbcccc")
@@ -30,8 +30,6 @@ class TestHeuristicScanner(unittest.TestCase):
         self.assertGreaterEqual(score, 1)
         self.assertIn("Bad file extension", reasons)
         self.assertTrue(any("Suspicious strings" in r for r in reasons))
-
-
 
 class TestReportManager(unittest.TestCase):
 

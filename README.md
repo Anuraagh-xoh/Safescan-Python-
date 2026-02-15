@@ -32,6 +32,6 @@ pip install python-magic
 
 Clone the repository:
 git clone <repo-url>
-cd S2S1CW1
+
 python gui.py
 
